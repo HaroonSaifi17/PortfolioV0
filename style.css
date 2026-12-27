@@ -747,3 +747,9 @@ body{
 .hr1{
     background: grey;
 }
+
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.contact2 p { text-align: center; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

@@ -20,42 +20,6 @@ function showmenu(){
     c20.style.transform='scale(1)';
     c19.style.transform='scale(0)';
 }
-function f1() {
-     var P1 = document.getElementById("Name");
-     var P2 = document.getElementById("Email");
-     var P3 = document.getElementById("Subject");
-     var P4 = document.getElementById("Message");
-     if(P1.value.length!=0 && P2.value.length>=5 && P3.value.length!=0 && P4.value.length!=0)
-     {
-     var Xhr = new XMLHttpRequest();
-     Xhr.open('GET', "https://api.telegram.org/bot5068815984:AAFDyJ9HYmfJmmqVq0prIv0C0vmXNFUKWNc/sendmessage?chat_id=1233632774&text=Name: " +P1.value+" Email: " +P2.value+ " Subject: " +P3.value+ " Message: " +P4.value+ "");
-     Xhr.send();
-     var P5 =document.getElementById("S3");
-     P5.style.display = 'inline-block';
-     setTimeout(function() {P5.style.display='none'}, 20000);
-     P1.style.boxShadow='none';
-     P2.style.boxShadow='none';
-     P3.style.boxShadow='none';
-     P4.style.boxShadow='none';
-     P1.value='';
-     P2.value='';
-     P3.value='';
-     P4.value='';
-     P5.value='';
-     }
-    else if (P1.value.length==0){
-      P1.style.boxShadow='0 0 0 2px red';
-    }
-    else if(P2.value.length<=5){
-      P2.style.boxShadow='0 0 0 2px red';
-    }
-    else if (P3.value.length==0){
-      P3.style.boxShadow='0 0 0 2px red';
-    }
-    else if (P4.value.length==0){
-      P4.style.boxShadow='0 0 0 2px red';
-    };
-}
 function slider1(){
     var c5=document.getElementById("z1");
     var c6=document.getElementById("z2");
@@ -156,9 +120,9 @@ function slider2(){
 var A5=screen.width;
 var startingX,movingX;
 function touchstart(event){
-    startingX=event.touches[0].clientX;
+    movingX=startingX=event.touches[0].clientX;
 }
-function touchmove(){
+function touchmove(event){
     movingX=event.touches[0].clientX;
 }
 function touchend(){
@@ -172,7 +136,7 @@ function touchend(){
     };
 }
 
-setInterval(function(){slider1()},10000)
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(slider1, 10000)
 
 function lod1(){
  var c9=document.getElementById("h5");
@@ -206,7 +170,7 @@ function scroll1(){
    document.addEventListener("DOMContentLoaded", () => {
         let options = {
           root: null,
-          rootMargin: "-250px 0px",
+          rootMargin: "0px 0px -10%",
           threshold: 0.05
         }
         let observer = new IntersectionObserver(beTouching, options);
