@@ -1,34 +1,11 @@
-# Personal Portfolio Website
+# Portfolio V0
 
-## Description
-Welcome to my portfolio website repository. Here, you'll find the source code for my personal portfolio website showcasing my projects, skills, and experiences.
+![HTML](https://img.shields.io/badge/HTML-16324f?style=flat) ![CSS](https://img.shields.io/badge/CSS-126e65?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-455a79?style=flat)
 
-## Features
-- Clean and professional design
-- Responsive layout for various devices
-- Integration with social media and contact forms
+Haroon Saifi’s first web portfolio pairs a short introduction with a swipeable project gallery.
 
-## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+![Portfolio V0 homepage](docs/preview.jpg)
 
-## Usage
-To use this project:
-1. Clone the repository: 
-```bash
-git clone https://github.com/HaroonSaifi17/PortfolioV0
-```
-2. Customize the content and design according to your preferences.
-3. Deploy the website on your hosting server to showcase your work.
+## Getting started
 
-## Disclaimer
-This portfolio website is intended to showcase my skills and projects. Any resemblance to phishing activities or malicious intent is unintentional and strictly prohibited.
-
-## Contributing
-Contributions and feedback are appreciated! If you have any suggestions or would like to contribute, feel free to fork the repository and submit a pull request.
-
-## Support
-For any questions or assistance, please contact me through the GitHub repository.
-
-## Author
-- [Haroon Saifi](https://github.com/HaroonSaifi17)
-
+Open `index.html` directly or run `uv run --no-project python -m http.server 8000 --bind 127.0.0.1` and visit [localhost:8000](http://localhost:8000). The email link opens your default mail application.
